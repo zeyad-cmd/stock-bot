@@ -1,0 +1,19 @@
+{
+  "type": "ma_cross",
+  "timeframe": "1d",
+  "stop": 0.05,
+  "trend": 50,
+  "fast": 10,
+  "slow": 20,
+  "found": "2026-12-08T15:44:24.139307+00:00",
+  "description": "MA cross 10/20 + trend>50, stop 5%, 1d",
+  "exam": {
+    "C_coins_profit": 4,
+    "C_coins": 5,
+    "C_ret": 0.08500690540972156,
+    "C_dd": 0.08791839231894683,
+    "C_loss_rate": 0.6,
+    "C_trades": 5.0,
+    "C_hold": -0.19764079584841354
+  }
+}

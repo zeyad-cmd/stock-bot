@@ -1,0 +1,12 @@
+{
+  "cash": 100.0,
+  "qty": 0.0,
+  "entry": 0.0,
+  "open_trade": null,
+  "last_signal_time": "2026-12-07 00:00:00+00:00",
+  "day": "2026-12-08",
+  "day_start_equity": 100.0,
+  "halted": false,
+  "since_learn": 0,
+  "next_check": 1796688005.0
+}

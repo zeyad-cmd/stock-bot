@@ -1,0 +1,5 @@
+mode,symbol,entry_time,exit_time,entry_price,exit_price,pnl,exit_reason,mistake,bars_held,rsi_zone,trend,volatility,session
+history,BTC/USDT,2026-04-10 00:00:00+00:00,2026-05-20 00:00:00+00:00,71823.87,76795.94,0.06722585143057414,MA cross down,none,40,high,below,normal,asia
+history,BTC/USDT,2026-08-12 00:00:00+00:00,2026-08-17 00:00:00+00:00,63631.81,62868.55,-0.013994944115844342,MA cross down,whipsaw (quick reversal),5,mid,below,calm,asia
+history,BTC/USDT,2026-08-20 00:00:00+00:00,2026-09-14 00:00:00+00:00,69369.45,76803.59,0.1051673753317468,MA cross down,none,25,high,above,calm,asia
+history,BTC/USDT,2026-09-22 00:00:00+00:00,2026-10-08 00:00:00+00:00,86663.32,82288.99,-0.05247499999999994,stop-loss,stopped out,16,high,above,normal,asia
